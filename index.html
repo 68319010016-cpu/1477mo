@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sidebar Example</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+.sidebar{
+    width:300px;
+    height:100vh;
+    overflow-y:auto;
+    background:#fff;
+    padding:20px;
+    box-shadow:3px 0 10px rgba(0,0,0,.1);
+}
+
+.sidebar h2{
+    text-align:center;
+    color:#6a1b9a;
+    margin-bottom:20px;
+}
+
+.card{
+    background:#fafafa;
+    border-radius:10px;
+    padding:15px;
+    margin-bottom:20px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.card h3{
+    color:#6a1b9a;
+    margin-bottom:10px;
+    border-left:5px solid #9c27b0;
+    padding-left:8px;
+}
+
+.card ul{
+    list-style:none;
+}
+
+.card ul li{
+    margin:8px 0;
+}
+
+.card ul li a{
+    color:#333;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.card ul li a:hover{
+    color:#9c27b0;
+    padding-left:6px;
+}
+
+.tag{
+    display:inline-block;
+    background:#e1bee7;
+    color:#6a1b9a;
+    padding:6px 12px;
+    border-radius:20px;
+    margin:5px;
+    font-size:14px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.tag:hover{
+    background:#9c27b0;
+    color:#fff;
+}
+
+.quick-link{
+    display:block;
+    text-decoration:none;
+    color:#fff;
+    background:#7b1fa2;
+    padding:10px;
+    margin:8px 0;
+    text-align:center;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.quick-link:hover{
+    background:#9c27b0;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    text-align:center;
+}
+
+th{
+    background:#7b1fa2;
+    color:#fff;
+    padding:8px;
+}
+
+td{
+    border:1px solid #ddd;
+    padding:8px;
+}
+
+td:hover{
+    background:#f3e5f5;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>📌 Sidebar</h2>
+
+<div class="card">
+<h3>📰 ข่าวล่าสุด</h3>
+<ul>
+<li><a href="#">เปิดรับสมัครนักศึกษาใหม่</a></li>
+<li><a href="#">ประกาศผลการแข่งขัน</a></li>
+<li><a href="#">กิจกรรมวันวิทยาศาสตร์</a></li>
+<li><a href="#">ตารางสอบปลายภาค</a></li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📂 หมวดหมู่</h3>
+<ul>
+<li><a href="#">ข่าวประชาสัมพันธ์</a></li>
+<li><a href="#">บทความ</a></li>
+<li><a href="#">กิจกรรม</a></li>
+<li><a href="#">ดาวน์โหลด</a></li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🏷️ Tags</h3>
+
+<span class="tag">HTML</span>
+<span class="tag">CSS</span>
+<span class="tag">JavaScript</span>
+<span class="tag">PHP</span>
+<span class="tag">MySQL</span>
+
+</div>
+
+<div class="card">
+<h3>⭐ สินค้ายอดนิยม</h3>
+<ul>
+<li><a href="#">Gaming Mouse</a></li>
+<li><a href="#">Mechanical Keyboard</a></li>
+<li><a href="#">Headset</a></li>
+<li><a href="#">USB Flash Drive</a></li>
+</ul>
+</div>
+
+<div class="card">
+<h3>⚡ เมนูลัด</h3>
+
+<a href="index.html" class="quick-link">🏠 หน้าแรก</a>
+
+<a href="about.html" class="quick-link">👤 เกี่ยวกับเรา</a>
+
+<a href="contact.html" class="quick-link">📞 ติดต่อ</a>
+
+<a href="download.html" class="quick-link">⬇ ดาวน์โหลด</a>
+
+</div>
+
+<div class="card">
+
+<h3>📅 ปฏิทิน</h3>
+
+<table>
+
+<tr>
+<th>อา</th>
+<th>จ</th>
+<th>อ</th>
+<th>พ</th>
+<th>พฤ</th>
+<th>ศ</th>
+<th>ส</th>
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+<td>8</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td>10</td>
+<td>11</td>
+<td>12</td>
+<td>13</td>
+<td>14</td>
+<td>15</td>
+</tr>
+
+<tr>
+<td>16</td>
+<td>17</td>
+<td>18</td>
+<td>19</td>
+<td>20</td>
+<td>21</td>
+<td>22</td>
+</tr>
+
+<tr>
+<td>23</td>
+<td>24</td>
+<td>25</td>
+<td>26</td>
+<td>27</td>
+<td>28</td>
+<td>29</td>
+</tr>
+
+<tr>
+<td>30</td>
+<td>31</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>
